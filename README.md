@@ -28,6 +28,17 @@ Builds a printable, multi-level worksheet pack, like a homeschool "book unit", f
 - **What to give it:** the book's title and author, and each reader's grade or age. Everything else has a default.
 - **Examples and prompt template:** [skills/novel-worksheet-builder/references/usage-examples.md](skills/novel-worksheet-builder/references/usage-examples.md)
 
+### study-coach
+
+Coaches guided self-study of a book, course, or learning path using Markdown study notes. You attempt each question closed-book first. The agent then checks your answers, teaches only the gaps, and re-tests older units.
+
+- **Use it for:** setting up the next chapter, week, or lesson; having your answers checked; being quizzed; reviewing earlier units; and seeing your progress.
+- **Modes:** Set up, Assess, Teach, Review, and Progress. Teach comes after an attempt, or when you are stuck.
+- **Scoring:** proposes a 1–5 comprehension score with the evidence behind it, using a rubric. You make the final call, and both scores are recorded if they differ.
+- **Where it writes:** only inside study folders, and only after showing proposed changes and getting your approval. It never writes your answers or ticks your checkboxes.
+- **Limits:** not for journaling, daily logs, or one-off questions unrelated to a study subject.
+- **Examples, templates, and rubric:** [usage examples](skills/study-coach/references/usage-examples.md), [templates for a new subject](skills/study-coach/references/templates.md), [scoring rubric](skills/study-coach/references/scoring-rubric.md)
+
 ## Using a skill
 
 Copy the skill's folder into your agent's skills directory. For Claude Code, a personal skill goes in `~/.claude/skills/<skill-name>/`. Then describe the task in plain words. The agent chooses a skill by matching your request to its `description`.
